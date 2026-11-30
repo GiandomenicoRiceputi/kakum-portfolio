@@ -1,22 +1,5 @@
 /* Artwork cards and artwork page details (gallery) */
 
-/* single artwork page: "More works" is rendered first in the DOM (async
-   rendering quirk) and moved visually below the article with order */
-.artwork-page {
-  display: flex;
-  flex-direction: column;
-}
-
-.artwork-page__main {
-  order: 1;
-  margin-block-start: 0;
-}
-
-.artwork-page__more {
-  order: 2;
-  margin-block-start: var(--space-xl);
-}
-
 
 .art-card {
   position: relative;

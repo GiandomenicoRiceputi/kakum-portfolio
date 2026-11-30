@@ -2,22 +2,8 @@
 layout: base
 ---
 
-<!-- Note: the "More works" loop must come before the image shortcode in source
-     order (async rendering quirk); CSS order puts it back below the article. -->
-<div class="region wrapper flow artwork-page" style="--region-space-top: var(--space-xl-2xl)">
-  <nav class="region flow artwork-page__more" aria-label="More works">
-    <h2>More works</h2>
-    <div class="grid" data-layout="thirds">
-      {% asyncEach item in collections.allArtworks %}
-        {% if item.url != page.url %}
-          {% set headingLevel = "h3" %}
-          {% include "partials/card-artwork.njk" %}
-        {% endif %}
-      {% endeach %}
-    </div>
-  </nav>
-
-  <article class="flow artwork-page__main">
+<div class="region wrapper flow" style="--region-space-top: var(--space-xl-2xl)">
+  <article class="flow">
     <header class="flow flow-space-2xs">
       <p>
         <a href="/gallery/">&larr; All works</a>
@@ -43,6 +29,29 @@ layout: base
 
     <div class="prose flow">{{ content | safe }}</div>
   </article>
+
+  <nav class="region flow" aria-label="More works">
+    <h2>More works</h2>
+    <div class="grid" data-layout="thirds">
+      {%- for item in collections.allArtworks -%}
+        {%- if item.url != page.url -%}
+          <article class="art-card">
+            <a
+              class="art-card__link"
+              href="{{ item.url | url }}"
+              style="--art-pos: {{ item.data.objectPosition | default('center') }}"
+            >
+              {%- image item.data.image, "", "", "lazy", null, "art-card__img" -%}
+              <h3 class="art-card__title text-step-1">{{ item.data.title }}</h3>
+              <p class="art-card__meta text-step-min-1">
+                {{ item.data.medium }} · {{ item.data.year }}
+              </p>
+            </a>
+          </article>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </nav>
 </div>
 
 {%- css "local" -%}
