@@ -1,67 +1,78 @@
 {
   "title": "Colors",
   "description": "Hex color codes that can be shared, cross-platform. They can be converted at point of usage, such as HSL for web or CMYK for print. neutral and vibrant colors are converted to color palettes, fixed colors are kept as they are",
-  "prefix": "color",
   "items": [
     {
       "name": "Gray 100",
-      "value": "#f8f8f8"
+      "value": "#faf8f6"
     },
     {
       "name": "Gray 200",
-      "value": "#e4e4e4"
+      "value": "#e6e4e2"
     },
     {
       "name": "Gray 300",
-      "value": "#aeaeae"
+      "value": "#afadab"
     },
     {
       "name": "Gray 400",
-      "value": "#808080"
+      "value": "#837f7c"
     },
     {
       "name": "Gray 500",
-      "value": "#636363"
+      "value": "#66625f"
     },
     {
       "name": "Gray 600",
-      "value": "#484848"
+      "value": "#4b4743"
     },
     {
       "name": "Gray 700",
-      "value": "#3a3a3a"
+      "value": "#3d3a36"
     },
     {
       "name": "Gray 800",
-      "value": "#2e2e2e"
+      "value": "#302d2a"
     },
     {
       "name": "Gray 900",
-      "value": "#161616"
+      "value": "#181613"
     },
     {
-      "name": "Pink",
-      "value": "#dd4462"
+      "name": "Forest",
+      "value": "#0f5c4d"
     },
     {
-      "name": "Pink Subdued",
-      "value": "#ce5769"
+      "name": "Forest Subdued",
+      "value": "#255a4d"
     },
     {
-      "name": "Blue",
-      "value": "#4467dd"
+      "name": "Terracotta",
+      "value": "#b14e28"
     },
     {
-      "name": "Blue Subdued",
-      "value": "#4d6cc8"
+      "name": "Terracotta Subdued",
+      "value": "#a6573b"
     },
     {
-      "name": "Gold",
-      "value": "#fbbe25"
+      "name": "Ochre",
+      "value": "#d9a03f"
     },
     {
-      "name": "Gold Subdued",
-      "value": "#f1c15b"
+      "name": "Ochre Subdued",
+      "value": "#d0a35c"
+    },
+    {
+      "name": "Forest Bright",
+      "value": "#5cb8a1"
+    },
+    {
+      "name": "Terracotta Bright",
+      "value": "#e8946c"
+    },
+    {
+      "name": "Ochre Bright",
+      "value": "#eec27e"
     }
   ]
 }

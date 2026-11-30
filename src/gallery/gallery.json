@@ -1,0 +1,4 @@
+{
+  "layout": "artwork",
+  "permalink": "/gallery/{{ title | slugify }}/index.html"
+}

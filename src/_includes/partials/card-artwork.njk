@@ -1,0 +1,13 @@
+{% set headingLevel = headingLevel | default("h2") %}
+
+<article class="art-card">
+  <a
+    class="art-card__link"
+    href="{{ item.url | url }}"
+    style="--art-pos: {{ item.data.objectPosition | default('center') }}"
+  >
+    {% image item.data.image, "", "", "lazy", null, "art-card__img" %}
+    <{{ headingLevel }} class="art-card__title text-step-1">{{ item.data.title }}</{{ headingLevel }}>
+    <p class="art-card__meta text-step-min-1">{{ item.data.medium }} · {{ item.data.year }}</p>
+  </a>
+</article>

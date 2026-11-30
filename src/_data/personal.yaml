@@ -1,13 +1,9 @@
 # Personal details used for public facing pages (legal pages) and footer platform links.
 
-email: hola@somemail.com
+email: hello@kakum.art
 address: |-
-  Organization name
-  Your street
-  12345, city
-  Tel: +34 928231911
+  Kakum Studio
+  Studio visits by appointment
 platforms:
-  github: 'https://github.com/madrilene/eleventy-excellent'
-  mastodon: 'https://front-end.social/@lene'
-  bluesky: 'https://bsky.app/profile/lenesaile.com'
-  kofi: 'https://ko-fi.com/lenesaile'
+  instagram: 'https://instagram.com/kakum.art'
+  github: 'https://github.com/GiandomenicoRiceputi/kakum-portfolio'

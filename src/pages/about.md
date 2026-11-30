@@ -1,22 +1,35 @@
 ---
-title: About
+title: 'About Kakum'
+description: 'Kakum is an emergent artist working with earth pigments, torn paper and stacked stone. Studio visits by appointment.'
+date: 'Last Modified'
 permalink: /about/index.html
-description: 'Eleventy Excellent is inspired by the companion website of Andy Bell’s talk "Be the browser’s mentor, not its micromanager".'
 layout: page
 ---
 
-This starter uses modern CSS, fluid type & space, flexible Layouts and Progressive Enhancement, wrapped in a basic template.
+{% image "./src/assets/images/gallery/studio.png", "A sunlit artist studio with large abstract canvases in forest green, terracotta and ochre leaning against the wall, jars of brushes on a wooden table, morning light through a window", "The studio in the morning — where the pigments are ground", "eager" %}
 
-It is built around the CSS boilerplate by Andy Bell and inspired by Andy's talk **'Be the browser’s mentor, not its micromanager'**.
+I am Kakum, an emergent artist working between collage, ink wash, raw pigment and small
+sculpture. My palette comes from the ground: ochre, terracotta, green earth — pigments I grind
+myself, slowly, before anything is allowed to become a painting.
 
-If you want to know exactly how it all works, [read this article on piccalil.li](https://piccalil.li/blog/a-css-project-boilerplate/).
+## Practice
 
-The aim is to spread the idea and use of this _excellent_ workflow. To work with it efficiently you should be familiar with [cube.fyi](https://cube.fyi/), [utopia.fyi](https://utopia.fyi/) and [every-layout.dev](https://every-layout.dev/).
+I am drawn to materials that keep their own memory: paper that frays where it is torn, ink that
+bleeds where it wants, stones that agree only briefly to be mountains. My job is mostly to
+negotiate.
 
-- buildexcellentwebsit.es
-- Study the [original CSS boilerplate](https://github.com/Set-Creative-Studio/cube-boilerplate/tree/main)
+Accessibility is not separate from this. Every piece I make is accompanied by a written
+description, because a work that can only be perceived one way has decided too early who it is
+for. You can read more in my
+[note on accessibility](/blog/accessibility-is-part-of-my-practice/).
 
-## Watch the talk
+## Exhibitions
 
-<div><custom-youtube @slug="JqnMI1AXl6w" @label="Andy Bell – Be the browser’s mentor, not its micromanager"> </custom-youtube></div>
+- **2026** — _Soft Ground_, group show, Spazio Terra (upcoming)
+- **2025** — _New Voices_, emerging artists showcase
 
+## Contact
+
+For studio visits, commissions or collaborations:
+[hello@kakum.art](mailto:hello@kakum.art). Studio visits are by appointment, and the studio is
+step-free.

@@ -1,54 +1,82 @@
 ---
 layout: base
 permalink: /index.html
-title: 'Eleventy Excellent'
-description: 'Eleventy starter using modern CSS, fluid type, fluid spacing, flexible layout and progressive enhancement.'
+title: 'Kakum — emergent artist'
+description: 'Kakum is an emergent artist working in collage, ink, pigment and stone. Visit the gallery, or read the studio notes.'
+gallery:
+  title: 'Selected works'
+  intro: 'Collage, ink, pigment and stone — each piece opens its own page with a full description.'
 blog:
-  title: 'Blog'
-  intro: "I'm showing the last 4 blog posts, but there might be more!"
+  title: 'Studio notes'
+  intro: 'Occasional writing from the studio: process, materials, and the thinking between works.'
 ---
 
 <div class="wrapper">
   <header class="full | section spot-color-theme-primary">
-    <div class="section__inner flow region">
-      <h1 class="text-center text-theme-light">{{ title }}</h1>
+    <div class="section__inner flow region" style="--region-space-top: var(--space-xl-2xl)">
+      <h1 class="text-center text-theme-light">Kakum</h1>
+      <p class="text-center text-theme-light text-step-1">
+        Emergent artist. I paint with earth, tear paper, and stack stones.
+      </p>
     </div>
     {% svg "divider/waves", null, "divider" %}
   </header>
 
   <article class="full | region">
     <div class="prose wrapper flow">
-      <h2 id="an-eleventy-starter">An Eleventy starter</h2>
-      <p>
-        Built around a CSS workflow that emphasizes guiding browser styling rather than micromanaging it. It
-        incorporates progressive enhancement, fluid type and spacing, and utilizes modern CSS features for
-        layout. The goal is to develop frontends that provide a great experience across all devices,
-        connection speeds, and usage contexts.
+      <p class="text-step-1">
+        My work begins in the soil: ochre, terracotta, green earth, ground by hand and given time.
+        It continues on paper and linen, and it ends — if it ever ends — in small quiet monuments of
+        stone.
       </p>
       <p>
-        <strong>This is <a href="https://github.com/madrilene/eleventy-excellent/">version {{ pkg.version }}</a>.</strong> I keep a
-        <a href="https://github.com/madrilene/eleventy-excellent/tree/v1">branch of v1</a>,
-        <a href="https://github.com/madrilene/eleventy-excellent/tree/v2">v2</a> and <a href="https://github.com/madrilene/eleventy-excellent/tree/v3">v3</a>. I  tried to <a href="/get-started/#docs-lol">document most features and methodologies</a>.
+        This site is my <a href="/gallery/">gallery</a> and my
+        <a href="/blog/">notebook</a>. It is built to be used by everyone: every image is described
+        in words, everything works by keyboard, and your preferences for light, dark and reduced
+        motion are respected. Read why in
+        <a href="/blog/accessibility-is-part-of-my-practice/">this note</a>, or see the
+        <a href="/accessibility/">accessibility statement</a>.
       </p>
-      <p><strong>Have fun</strong> and let me know if you find any issues or have ideas for improvements!</p>
     </div>
   </article>
 
-  <section class="full | region">
-    <div class="prose wrapper flow">
-      <h2>{{ blog.title }}</h2>
-      {% if blog.intro %}
-        <p>{{ blog.intro }}</p>
-      {% endif %}
-      <div class="feature |  region region-space-l">
-        <custom-masonry layout="50-50">
-          {% set itemList = collections.allPosts %}
-					{% asyncEach item in itemList.slice(0, 4) %}
-            {% set headingLevel = "h3" %}
-						{% include "partials/card-blog.njk" %}
-					{% endeach %}
-        </custom-masonry>
+  <section class="full | region" aria-labelledby="featured-works">
+    <div class="wrapper flow">
+      <h2 id="featured-works">{{ gallery.title }}</h2>
+      <p>{{ gallery.intro }}</p>
+      <div class="grid" data-layout="thirds">
+        {% asyncEach item in collections.allArtworks.slice(0, 3) %}
+          {% include "partials/card-artwork.njk" %}
+        {% endeach %}
       </div>
+      <p>
+        <a class="button" data-button-variant="primary" href="/gallery/"
+          ><span>Visit the full gallery</span></a
+        >
+      </p>
+    </div>
+  </section>
+
+  <section class="full | region" aria-labelledby="latest-notes">
+    <div class="wrapper flow">
+      <h2 id="latest-notes">{{ blog.title }}</h2>
+      <p>{{ blog.intro }}</p>
+      <custom-masonry layout="50-50">
+        {% set itemList = collections.allPosts %}
+        {% asyncEach item in itemList.slice(0, 2) %}
+          {% set headingLevel = "h3" %}
+          {% include "partials/card-blog.njk" %}
+        {% endeach %}
+      </custom-masonry>
+      <p>
+        <a class="button" data-button-variant="secondary" href="/blog/"
+          ><span>Read all studio notes</span></a
+        >
+      </p>
     </div>
   </section>
 </div>
+
+{%- css "local" -%}
+  {%- include 'css/artwork.css' -%}
+{%- endcss -%}

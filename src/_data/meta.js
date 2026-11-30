@@ -1,40 +1,41 @@
 export const url = process.env.URL || 'http://localhost:8080';
 // Extract domain from `url`
 export const domain = new URL(url).hostname;
-export const siteName = 'Eleventy Excellent';
-export const siteDescription = 'Eleventy starter for building modern, resilient websites';
+export const siteName = 'Kakum';
+export const siteDescription =
+  'Kakum is an emergent artist. This is her gallery of works and her studio notes — a space for art and writing, built to be accessible to everyone.';
 export const siteType = 'Person'; // schema
 export const locale = 'en_EN';
 export const lang = 'en';
 export const skipContent = 'Skip to content';
 // for the site content author, used in <head> meta and post h-card microformat
 export const author = {
-  name: 'Lene Saile', // i.e. Lene Saile - page / blog author's name. Must be set.
+  name: 'Kakum', // i.e. Lene Saile - page / blog author's name. Must be set.
   avatar: '/icon-512x512.png', // path to the author's avatar. In this case just using a favicon.
-  fediverse: '@lene@front-end.social', // used for highlighting journalism on the fediverse. Can be Mastodon, Flipboard, Threads, WordPress (with the ActivityPub plugin installed), PeerTube, Pixelfed, etc. https://blog.joinmastodon.org/2024/07/highlighting-journalism-on-mastodon/
+  fediverse: '', // used for highlighting journalism on the fediverse. Can be Mastodon, Flipboard, Threads, WordPress (with the ActivityPub plugin installed), PeerTube, Pixelfed, etc. https://blog.joinmastodon.org/2024/07/highlighting-journalism-on-mastodon/
   me: [
     // loop over verified rel=me profiles in the HTML <head>
-    'https://front-end.social/@lene'
   ]
 };
 // for the site developer, used for footer credits and humans.txt info
 export const creator = {
-  name: 'Lene Saile', // i.e. Lene Saile - creator's (developer) name.
-  email: 'hola@lenesaile.com',
-  website: 'https://www.lenesaile.com',
-  social: 'https://front-end.social/@lene'
+  name: 'Kakum Studio', // i.e. Lene Saile - creator's (developer) name.
+  email: 'hello@kakum.art',
+  website: 'https://kakum.art',
+  social: ''
 };
 export const pathToSvgLogo = 'src/assets/svg/misc/logo.svg'; // used for favicon generation
-export const themeColor = '#dd4462'; // used in manifest, for example primary color value
-export const themeLight = '#f8f8f8'; // used for meta tag theme-color, if light colors are prefered. best use value set for light bg
-export const themeDark = '#2e2e2e'; // used for meta tag theme-color, if dark colors are prefered. best use value set for dark bg
+export const themeColor = '#0f5c4d'; // used in manifest, for example primary color value
+export const themeLight = '#f7f4ee'; // used for meta tag theme-color, if light colors are prefered. best use value set for light bg
+export const themeDark = '#1c1a17'; // used for meta tag theme-color, if dark colors are prefered. best use value set for dark bg
 export const opengraph_default = '/assets/images/template/opengraph-default.jpg'; // fallback/default meta image
 export const opengraph_default_alt =
-  "Visible content: An Eleventy starter with CUBE CSS, Every Layout, Design Tokens and Tailwind for utility classes. A workflow for building modern and resilient websites, introduced by Andy Bell's project buildexcellentwebsit.es"; // alt text for default meta image
+  'Kakum — emergent artist. Gallery of works and studio notes.'; // alt text for default meta image
 export const blog = {
   // RSS feed
-  name: 'My Web Development Blog',
-  description: 'Tell the world what you are writing about in your blog. It will show up in feed readers.',
+  name: 'Studio Notes — Kakum',
+  description:
+    'Notes from the studio: process, works in progress, exhibitions and everything in between. Written by Kakum.',
   // feed links are looped over in the head. You may add more to the array.
   feedLinks: [
     {
@@ -51,9 +52,9 @@ export const blog = {
   // Tags
   tagSingle: 'Tag',
   tagPlural: 'Tags',
-  tagMore: 'More tags:',
+  tagMore: 'More topics:',
   // pagination
-  paginationLabel: 'Blog',
+  paginationLabel: 'Studio Notes',
   paginationPage: 'Page',
   paginationPrevious: 'Previous',
   paginationNext: 'Next',
@@ -106,7 +107,7 @@ export const robots = {
 export const tests = {
   pa11y: {
     // keep customPaths empty if you want to test all pages
-    customPaths: ['/', '/about/', '/blog/', '/styleguide/'],
+    customPaths: ['/', '/gallery/', '/blog/', '/about/', '/accessibility/'],
     globalIgnore: []
   }
 };
@@ -115,4 +116,4 @@ export const viewRepo = {
   allow: true,
   infoText: 'View this page on GitHub'
 };
-export const easteregg = true;
+export const easteregg = false;

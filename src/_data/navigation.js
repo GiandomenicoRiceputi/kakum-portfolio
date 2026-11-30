@@ -1,26 +1,22 @@
 export default {
   top: [
     {
+      text: 'Gallery',
+      url: '/gallery/'
+    },
+    {
+      text: 'Studio Notes',
+      url: '/blog/'
+    },
+    {
       text: 'About',
       url: '/about/'
-    },
-    {
-      text: 'Docs',
-      url: '/get-started/'
-    },
-    {
-      text: 'Built with',
-      url: '/built-with/'
-    },
-    {
-      text: 'Blog',
-      url: '/blog/'
     }
   ],
   bottom: [
     {
-      text: 'Style guide',
-      url: '/styleguide/'
+      text: 'Accessibility',
+      url: '/accessibility/'
     },
     {
       text: 'Imprint',
@@ -29,10 +25,6 @@ export default {
     {
       text: 'Privacy',
       url: '/privacy/'
-    },
-    {
-      text: 'Accessibility',
-      url: '/accessibility/'
     }
   ]
 };

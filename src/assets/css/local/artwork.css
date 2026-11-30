@@ -1,0 +1,87 @@
+/* Artwork cards and artwork page details (gallery) */
+
+/* single artwork page: "More works" is rendered first in the DOM (async
+   rendering quirk) and moved visually below the article with order */
+.artwork-page {
+  display: flex;
+  flex-direction: column;
+}
+
+.artwork-page__main {
+  order: 1;
+  margin-block-start: 0;
+}
+
+.artwork-page__more {
+  order: 2;
+  margin-block-start: var(--space-xl);
+}
+
+
+.art-card {
+  position: relative;
+}
+
+.art-card__link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.art-card picture {
+  display: block;
+}
+
+.art-card__img {
+  inline-size: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  object-position: var(--art-pos, center);
+  border-radius: var(--border-radius-small, 0.25rem);
+}
+
+.art-card__title {
+  margin-block-start: var(--space-2xs);
+  font-family: var(--font-display);
+}
+
+.art-card__link:hover .art-card__title {
+  text-decoration: underline;
+  text-underline-offset: var(--underline-offset);
+}
+
+.art-card__link:focus-visible {
+  outline: var(--focus-stroke-width, var(--stroke-width-emphasis)) solid
+    var(--focus-color, var(--color-primary));
+  outline-offset: var(--focus-offset, 0.3ch);
+}
+
+.art-card__meta {
+  color: var(--color-text-accent);
+}
+
+/* respect reduced motion for the subtle hover lift */
+@media (prefers-reduced-motion: no-preference) {
+  .art-card__img {
+    transition: transform var(--transition-duration) var(--transition-timing);
+  }
+
+  .art-card__link:hover .art-card__img {
+    transform: scale(1.02);
+  }
+}
+
+/* facts list on single artwork pages */
+.art-facts {
+  list-style: none;
+  padding: 0;
+}
+
+.art-facts > div {
+  display: flex;
+  gap: var(--space-3xs);
+}
+
+.art-facts dd {
+  margin: 0;
+}

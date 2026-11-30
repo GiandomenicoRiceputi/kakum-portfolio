@@ -1,36 +1,48 @@
 ---
 title: 'Accessibility Statement'
-description: 'Commitment to digital accessibility and how to report accessibility issues.'
-date: "Last Modified"
+description: 'Kakum’s commitment to digital accessibility and how to report accessibility issues.'
+date: 'Last Modified'
 permalink: /accessibility/index.html
 layout: page
 ---
 
-Accessibility design is about ensuring equal access for people with disabilities. It is about removing barriers to access.
-
-I am very committed to this principle and I continually try to improve the user experience for everyone.
+I believe a work of art — and a website — should not decide in advance who it is for.
+Accessibility is part of my artistic practice, not an extra.
 
 ## Conformance Status
 
-The [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/) define requirements for designers and developers to improve accessibility for people with disabilities. It defines three levels of conformance: Level A, Level AA, and Level AAA.
+The [Web Content Accessibility Guidelines (WCAG)](https://www.w3.org/WAI/standards-guidelines/wcag/)
+define requirements for designers and developers to improve accessibility for people with
+disabilities, across three levels: A, AA and AAA.
 
-_Eleventy Excellent_ aims to be conformant with [ WCAG 2.1 Level AA.](https://www.w3.org/WAI/standards-guidelines/wcag/)
+This website aims to be conformant with **WCAG 2.1 Level AA**.
 
-Compliance depends on how users implement and customize the starter for their specific content and use cases.
+## What that means in practice
+
+- **Keyboard access**: every page can be used without a mouse. A skip link is the first stop, and
+  focus is always visible.
+- **Your preferences are respected**: light or dark mode, reduced motion, and larger text all
+  follow your system settings — with a manual theme toggle in the footer.
+- **Legible type**: body text is set in Atkinson Hyperlegible, a typeface designed for readers
+  with low vision.
+- **Described images**: every artwork carries a description written by the artist herself.
+- **Clear structure**: semantic landmarks, headings in order, and descriptive link text
+  throughout.
 
 ## Testing
 
-[pa11y-ci](https://github.com/pa11y/pa11y-ci) is used to run automated accessibility tests, [see the Docs](/get-started/#tests).
+This site is audited automatically with [pa11y-ci](https://github.com/pa11y/pa11y-ci) on every
+update, and reviewed manually with keyboard navigation and a screen reader.
 
 ## Feedback
 
-I very much welcome your feedback and suggestions on the accessibility of this starter project. Please let me know if you encounter any accessibility barriers:
+If you encounter any accessibility barrier on this site, I want to know:
 
-- **GitHub Issues**: [Report accessibility issues](https://github.com/madrilene/eleventy-excellent/issues)
-- **Email**: {{ personal.email }}
+- **Email**: [{{ personal.email }}](mailto:{{ personal.email }})
+- **GitHub**: [open an issue](https://github.com/GiandomenicoRiceputi/kakum-portfolio/issues)
 
-**Response Time**: I aim to respond to feedback within one week.
+**Response time**: I aim to respond to accessibility feedback within one week.
 
 ---
 
-*Last updated: {{ page.date | formatDate('MMMM D, YYYY') }}*
+_Last updated: {{ page.date | formatDate('MMMM D, YYYY') }}_

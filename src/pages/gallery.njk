@@ -1,0 +1,35 @@
+---
+layout: base
+title: 'Gallery'
+description: 'Selected works by Kakum — collage, ink wash, pigment and stone, 2024–2026.'
+permalink: /gallery/index.html
+---
+
+<div class="wrapper">
+  <header class="full | section spot-color-theme-primary">
+    <div class="section__inner flow region">
+      <h1 class="text-center text-theme-light">{{ title }}</h1>
+      <p class="text-center text-theme-light">Selected works, 2024 – 2026</p>
+    </div>
+    {% svg "divider/waves", null, "divider" %}
+  </header>
+
+  <div class="region flow" style="--region-space-top: var(--space-xl-2xl)">
+    <p>
+      Every piece has its own page with a full description of what you see. If an image is ever
+      hard to perceive or something here creates a barrier, please
+      <a href="mailto:hello@kakum.art">tell me</a> — describing my work accessibly is part of my
+      practice.
+    </p>
+
+      <div class="grid" data-layout="thirds" style="--gutter: var(--space-m)">
+      {% asyncEach item in collections.allArtworks %}
+        {% include "partials/card-artwork.njk" %}
+      {% endeach %}
+    </div>
+  </div>
+</div>
+
+{%- css "local" -%}
+  {%- include 'css/artwork.css' -%}
+{%- endcss -%}

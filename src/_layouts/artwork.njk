@@ -1,0 +1,50 @@
+---
+layout: base
+---
+
+<!-- Note: the "More works" loop must come before the image shortcode in source
+     order (async rendering quirk); CSS order puts it back below the article. -->
+<div class="region wrapper flow artwork-page" style="--region-space-top: var(--space-xl-2xl)">
+  <nav class="region flow artwork-page__more" aria-label="More works">
+    <h2>More works</h2>
+    <div class="grid" data-layout="thirds">
+      {% asyncEach item in collections.allArtworks %}
+        {% if item.url != page.url %}
+          {% set headingLevel = "h3" %}
+          {% include "partials/card-artwork.njk" %}
+        {% endif %}
+      {% endeach %}
+    </div>
+  </nav>
+
+  <article class="flow artwork-page__main">
+    <header class="flow flow-space-2xs">
+      <p>
+        <a href="/gallery/">&larr; All works</a>
+      </p>
+      <h1 class="gradient-text">{{ title }}</h1>
+      <dl class="art-facts | cluster gutter-s text-step-min-1">
+        <div>
+          <dt class="visually-hidden">Year</dt>
+          <dd>{{ year }}</dd>
+        </div>
+        <div>
+          <dt class="visually-hidden">Medium</dt>
+          <dd>{{ medium }}</dd>
+        </div>
+        <div>
+          <dt class="visually-hidden">Dimensions</dt>
+          <dd>{{ dimensions }}</dd>
+        </div>
+      </dl>
+    </header>
+
+    {% image image, alt or "", caption, "eager", "feature" %}
+
+    <div class="prose flow">{{ content | safe }}</div>
+  </article>
+</div>
+
+{%- css "local" -%}
+  {%- include 'css/artwork.css' -%}
+{%- endcss -%}

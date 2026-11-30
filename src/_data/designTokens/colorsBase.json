@@ -4,23 +4,36 @@
   "shades_neutral": [
     {
       "name": "Gray",
-      "value": "#888888"
+      "value": "#837669"
     }
   ],
   "shades_vibrant": [],
   "light_dark": [
     {
-      "name": "Pink",
-      "value": "#dd4462"
+      "name": "Forest",
+      "value": "#0f5c4d"
     },
     {
-      "name": "Blue",
-      "value": "#4467dd"
+      "name": "Terracotta",
+      "value": "#b14e28"
     },
     {
-      "name": "Gold",
-      "value": "#fbbe25"
+      "name": "Ochre",
+      "value": "#d9a03f"
     }
   ],
-  "standalone": []
+  "standalone": [
+    {
+      "name": "Forest Bright",
+      "value": "#5cb8a1"
+    },
+    {
+      "name": "Terracotta Bright",
+      "value": "#e8946c"
+    },
+    {
+      "name": "Ochre Bright",
+      "value": "#eec27e"
+    }
+  ]
 }
